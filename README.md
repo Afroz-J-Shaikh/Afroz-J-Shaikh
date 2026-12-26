@@ -2,12 +2,13 @@
 
 ## 🚀 About Me
 
- I am an **Aspiring DevOps Engineer** 
-- 💡 Passionate about automation, cloud-native solutions, and troubleshooting real-world workflows.  
-- 🌱 Currently completing a DevOps course and building project-based experience to reflect one year of practical learning.  
-- 🌱 Always learning about **emerging technologies** and **best practices**
-- 💬 Ask me about **Python and DevOps**
-- ⚡ Fun fact: I love sharing knowledge through **GitHub & LinkedIn**
+DevOps Engineer at **Engivolve Technologies**, based in Pune, India.
+
+- ☁️ Plan and design AWS infrastructure, CI/CD pipelines and secure deployments for a multi-tenant SaaS platform
+- 🔐 Focus on DevSecOps: security-gated pipelines, least-privilege access and secrets management
+- ⚙️ Work with Terraform, GitHub Actions, Docker, Kubernetes and ArgoCD (GitOps)
+- 🎓 Certified DevOps Engineer – Associate
+- 💬 Ask me about AWS, Kubernetes, CI/CD, Git
 
 ---
 
@@ -24,7 +25,6 @@
   <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="40" height="40"/>
